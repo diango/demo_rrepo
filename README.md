@@ -1,0 +1,4 @@
+# A Todo project
+This project is about a todo app in JavaFX
+
+## Sub headline
